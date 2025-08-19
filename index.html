@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grow Up Business — Social Media Marketing</title>
+  <meta name="description" content="Grow Up Business — Social Media Promotion Package: followers, reach, engagement & visibility. Facebook & Instagram Ads, Lead Generation, Page Management.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --brand: #2563eb;
+      --brand2: #4f46e5;
+      --accent: #f97316;
+      --card: #f3f4f6;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: var(--text); background: var(--bg); scroll-behavior: smooth; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; padding: 0 20px; margin: 0 auto; }
+
+    /* Header */
+    header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,.85); backdrop-filter: blur(8px); border-bottom: 1px solid #e5e7eb; }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; }
+    .brand { font-weight: 700; }
+    .nav-links a { margin-left: 18px; font-size: 14px; color: #374151; }
+    .cta { background: var(--brand); color: #fff; padding: 10px 16px; border-radius: 999px; font-weight: 600; }
+    .cta:hover { background: #1d4ed8; }
+    .btn-outline { border: 1px solid #d1d5db; padding: 10px 16px; border-radius: 999px; font-weight: 600; }
+    .btn-outline:hover { background: #f9fafb; }
+
+    /* Hero */
+    .hero { background: linear-gradient(90deg, var(--brand), var(--brand2)); color: #fff; text-align: center; padding: 80px 20px; }
+    .hero h1 { font-size: 42px; margin: 0 0 12px; }
+    .hero p { font-size: 18px; opacity: .95; max-width: 780px; margin: 0 auto 24px; }
+    .chips { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 800px; margin: 28px auto 0; }
+    .chip { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 14px; padding: 12px; font-size: 14px; }
+
+    /* Sections */
+    section { padding: 70px 0; }
+    h2.section-title { font-size: 32px; text-align: center; margin: 0 0 28px; }
+
+    /* Services grid */
+    .grid { display: grid; gap: 18px; }
+    @media (min-width: 768px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+    .card { background: var(--card); border-radius: 16px; padding: 20px; border: 1px solid #e5e7eb; }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+
+    /* Pricing */
+    .pricing { display: grid; gap: 20px; }
+    @media (min-width: 900px) { .pricing { grid-template-columns: 1fr 1fr; } }
+    .price { font-size: 34px; color: var(--accent); font-weight: 700; }
+
+    /* About */ 
+    .about { display: grid; gap: 20px; }
+    @media (min-width: 900px) { .about { grid-template-columns: 1.2fr .8fr; } }
+    .kpi { background:#f9fafb; border:1px solid #e5e7eb; border-radius: 14px; padding: 16px; text-align:center; font-size:14px; }
+
+    /* Portfolio */
+    .portfolio { display: grid; gap: 16px; }
+    @media (min-width: 768px) { .portfolio { grid-template-columns: repeat(3, 1fr); } }
+    .thumb { height: 160px; border-radius: 14px 14px 0 0; background: linear-gradient(135deg,#eef2ff,#dbeafe); display:flex; align-items:center; justify-content:center; font-size:40px; }
+    .thumbcard { border:1px solid #e5e7eb; border-radius: 14px; overflow:hidden; background:#fff;}
+    .thumbcard .meta { padding: 12px 14px; }
+
+    /* Blog */
+    .bloggrid { display:grid; gap: 16px; }
+    @media (min-width: 900px) { .bloggrid { grid-template-columns: repeat(3, 1fr); } }
+    .post { border:1px solid #e5e7eb; border-radius: 14px; padding: 16px; }
+
+    /* Contact */
+    form { display:grid; gap: 12px; }
+    @media (min-width: 768px) { form { grid-template-columns: 1fr 1fr; } }
+    input, textarea { padding: 12px 14px; border:1px solid #d1d5db; border-radius: 12px; font: inherit; }
+    textarea { grid-column: 1 / -1; min-height: 120px; }
+    .submit { grid-column: 1 / -1; background: var(--brand); color:#fff; border:none; border-radius: 999px; padding: 12px 16px; font-weight: 600; }
+    .submit:hover { background:#1d4ed8; }
+
+    footer { border-top:1px solid #e5e7eb; padding: 26px 0; text-align:center; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Grow Up Business <span style="color:var(--brand)">SMMA</span></div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Packages</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="https://wa.me/919667349262?text=Hi%20Grow%20Up%20Business%2C%20I%20want%20Social%20Media%20Marketing" target="_blank">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Take Your Brand to the Next Level 🚀</h1>
+        <p>Unlock growth with our Social Media Promotion Package – followers, reach, engagement & visibility, all in one powerful deal!</p>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:16px">
+          <a class="cta" href="#pricing">Get Started Today</a>
+          <a class="btn-outline" href="#services">See Services</a>
+        </div>
+        <div class="chips">
+          <div class="chip">Followers Growth ✅</div>
+          <div class="chip">Reach + Engagement ✅</div>
+          <div class="chip">Targeted Ads ✅</div>
+          <div class="chip">Affordable Packages ✅</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <div class="grid grid-3">
+          <div class="card"><h3>FB & IG Page Creation</h3><p>Set-up + optimization + branding.</p></div>
+          <div class="card"><h3>Page Management</h3><p>Calendar, posting, replies & hygiene.</p></div>
+          <div class="card"><h3>Creative Posts & Reels</h3><p>Eye-catching designs & edits.</p></div>
+          <div class="card"><h3>Organic Reach</h3><p>800–1000+ daily reach (typical).</p></div>
+          <div class="card"><h3>Ads Management</h3><p>Location, age & interest targeting.</p></div>
+          <div class="card"><h3>Lead Generation</h3><p>High-intent lead forms & DMs.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" style="background:#f9fafb">
+      <div class="container">
+        <h2 class="section-title">Packages & Pricing</h2>
+        <div class="pricing">
+          <div class="card" style="text-align:center; background:#fff">
+            <h3 style="margin:0 0 4px">Social Media Promotion (Monthly)</h3>
+            <p style="color:var(--muted); margin: 0 0 14px">Page Management • Creative Content • Ads • Lead Gen</p>
+            <div class="price">₹9,999 <span style="color:#6b7280; font-size:16px">/ month</span></div>
+            <p style="color:#6b7280; font-size:12px; margin:8px 0 18px">*Ad budget extra, flexible as per goals.</p>
+            <a class="cta" href="#contact">Enquire Now</a>
+          </div>
+          <div class="card" style="background:#fff">
+            <h4 style="margin:0 0 12px">What you get</h4>
+            <ul style="padding-left:18px; line-height:1.9">
+              <li>12–20 posts/reels per month</li>
+              <li>Comment & DM hygiene (basic)</li>
+              <li>1–2 ad campaigns (A/B tests)</li>
+              <li>Monthly performance report</li>
+              <li>Strategy call & calendar planning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Grow Up Business</h2>
+        <div class="about">
+          <div class="card">
+            <p>We help local businesses grow faster with practical social media marketing. From setting up your Facebook & Instagram presence to running performance-focused ads and lead generation, we manage end-to-end execution so you can focus on your business.</p>
+            <ul style="padding-left:18px; line-height:1.9; margin-top:12px">
+              <li>Industry-ready creatives & reels</li>
+              <li>Audience-first targeting (location, age, interest)</li>
+              <li>Transparent reporting & clear ROI</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4 style="margin-top:0">Quick Stats</h4>
+            <div style="display:grid; gap:12px; grid-template-columns: repeat(3,1fr)">
+              <div class="kpi">800–1000+ <br> Daily Reach</div>
+              <div class="kpi">FB + IG <br> Ads Mgmt</div>
+              <div class="kpi">Lead Gen <br> Focus</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" style="background:#f9fafb">
+      <div class="container">
+        <h2 class="section-title">Portfolio (Samples)</h2>
+        <div class="portfolio">
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #1</b><br><small>Post / Reel / Ad sample</small></div></div>
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #2</b><br><small>Post / Reel / Ad sample</small></div></div>
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #3</b><br><small>Post / Reel / Ad sample</small></div></div>
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #4</b><br><small>Post / Reel / Ad sample</small></div></div>
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #5</b><br><small>Post / Reel / Ad sample</small></div></div>
+          <div class="thumbcard"><div class="thumb">📱</div><div class="meta"><b>Creative #6</b><br><small>Post / Reel / Ad sample</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog">
+      <div class="container">
+        <h2 class="section-title">Tips & Insights</h2>
+        <div class="bloggrid">
+          <article class="post"><h3>How much ad budget do I need?</h3><p>Start small, test creatives & audiences, then scale winners. Even ₹150–300/day can validate.</p><p><a class="btn-outline" href="#contact">Talk to us →</a></p></article>
+          <article class="post"><h3>Reels that work for local biz</h3><p>Show service, face cam intro, quick before/after, clear CTA in caption.</p><p><a class="btn-outline" href="#contact">Talk to us →</a></p></article>
+          <article class="post"><h3>Lead gen basics</h3><p>Use simple forms, ask only 3–4 fields, respond within 15 minutes for best conversion.</p><p><a class="btn-outline" href="#contact">Talk to us →</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="background:#f9fafb">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="text-align:center; margin-top:-6px">Call us at <b>+91 9667349262</b> • <b>+91 9953742910</b></p>
+        <div style="display:flex; gap:12px; justify-content:center; margin:16px 0 26px">
+          <a class="cta" target="_blank" href="https://wa.me/919667349262?text=Hi%20Grow%20Up%20Business%2C%20I%20want%20Social%20Media%20Marketing">Chat on WhatsApp</a>
+          <a class="btn-outline" href="tel:+919667349262">Call Now</a>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('Thanks! We will contact you shortly.');">
+          <input placeholder="Your Name" required>
+          <input placeholder="Phone / Email" required>
+          <input style="grid-column:1/-1" placeholder="Business Type (e.g., Salon, Cafe)">
+          <textarea placeholder="Tell us what you need"></textarea>
+          <button class="submit" type="submit">Send Enquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2025 Grow Up Business — Social Media Marketing. All rights reserved.</div>
+  </footer>
+</body>
+</html>
